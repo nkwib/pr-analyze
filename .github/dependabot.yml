@@ -21,6 +21,10 @@ updates:
     schedule:
       interval: monthly
     open-pull-requests-limit: 3
+    ignore:
+      # mdsvex 1.x is a rewrite without escapeSvelte, which vite.config.js imports.
+      - dependency-name: mdsvex
+        update-types: ["version-update:semver-major"]
     groups:
       docs-stack:
         patterns:
