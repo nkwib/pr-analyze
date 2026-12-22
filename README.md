@@ -8,7 +8,7 @@ The PR Compass command-line interface. Runs the deterministic OSS analysis pipel
 npm install -g @prcompass/cli
 ```
 
-ESM-only. Requires Node 20+ and `git` available on `$PATH`.
+ESM-only. Requires Node 22.12.0+ and `git` available on `$PATH`.
 
 ## Quick start
 

@@ -17,7 +17,7 @@ The CLI exposes **one** subcommand: `analyze`. Everything you can do with the bi
 ```sh
 prcompass --help                # top-level
 prcompass analyze --help        # subcommand
-prcompass --version             # prints "0.1.0"
+prcompass --version             # prints "0.2.0"
 ```
 
 ## `prcompass analyze`
@@ -141,4 +141,4 @@ Options:
 
 ## Future commands
 
-The package's surface is **deliberately one command** for v0.1.x. Future commands (e.g. `prcompass diff`, `prcompass risk`) would each take a focused slice of the analysis output rather than re-running the pipeline. None are scheduled at the time of writing.
+The package's surface is **deliberately one command** for v0.2.x. Future commands (e.g. `prcompass diff`, `prcompass risk`) would each take a focused slice of the analysis output rather than re-running the pipeline. None are scheduled at the time of writing.

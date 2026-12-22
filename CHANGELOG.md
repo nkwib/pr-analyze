@@ -4,6 +4,8 @@ All notable changes to this package will be documented in this file. The format 
 
 ## [Unreleased]
 
+## [0.2.0]
+
 ### Added
 
 - `prcompass analyze --github <owner>/<repo>#<number>` analyzes a GitHub pull
@@ -18,6 +20,8 @@ All notable changes to this package will be documented in this file. The format 
   `GH_TOKEN`) from the environment; never accepted as a CLI argument.
 
 ### Changed
+
+- Commander 15 requires Node.js 22.12.0 or later.
 
 - Replaced the vendored, trimmed reimplementations of the analysis engine
   (`src/vendor/core`) and the triage filter (`src/vendor/pr-triage-filter`)
@@ -53,8 +57,6 @@ All notable changes to this package will be documented in this file. The format 
   `triage.verdicts` (`{ path, verdict, reason }`, no `ruleId`), plus the
   `risk.files` / `churn.files` sibling arrays.
 - Removed the stale "package is `private: true`" claim from the guide.
-- Docs-site meta descriptions no longer imply the CLI itself can analyze a
-  GitHub PR; GitHub PR enrichment is programmatic-only, via `GitHubAdapter`.
 
 ### Added
 

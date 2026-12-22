@@ -21,7 +21,7 @@
   <div class="inner">
     <a href="/" class="brand" aria-label="pr-analyze home">
       <Logo />
-      <span class="version" aria-hidden="true">analyze · v0.1</span>
+      <span class="version" aria-hidden="true">analyze · v0.2</span>
     </a>
 
     <nav class="nav" aria-label="Primary">
