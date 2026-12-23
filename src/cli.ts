@@ -2,6 +2,7 @@
 import { existsSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { Command, Option } from "commander";
+import pkg from "../package.json" with { type: "json" };
 
 import { runAnalyzeCommand } from "./commands/analyze.js";
 import { resolveAdapter } from "./commands/resolve-adapter.js";
@@ -26,7 +27,7 @@ program
   .description(
     "PR Compass CLI — deterministic OSS analysis of a git diff against the repo's history.",
   )
-  .version("0.1.0");
+  .version(pkg.version);
 
 program
   .command("analyze")

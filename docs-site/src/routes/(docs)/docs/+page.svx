@@ -14,7 +14,7 @@ title: '@prcompass/cli · Guide'
 
 The PR Compass CLI runs the deterministic OSS analysis pipeline over a git diff, or a GitHub pull request. Output is **JSON by default** (one document to stdout); pass `--format human` for a terminal-friendly summary.
 
-ESM-only. Requires **Node 20+** and **`git` available on `$PATH`**.
+ESM-only. Requires **Node 22.12.0+** and **`git` available on `$PATH`**.
 
 <h2 id="install">Install</h2>
 
